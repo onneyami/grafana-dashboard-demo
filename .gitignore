@@ -1,0 +1,11 @@
+charts/
+*.tgz
+
+.kube/
+.kind/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
