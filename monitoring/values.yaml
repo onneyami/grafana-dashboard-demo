@@ -1,0 +1,24 @@
+grafana:
+  adminPassword: admin
+  dashboardProviders:
+    dashboardproviders.yaml:
+      apiVersion: 1
+      providers:
+      - name: 'default'
+        orgId: 1
+        folder: 'Applications'
+        type: file
+        disableDeletion: false
+        editable: true
+        options:
+          path: /var/lib/grafana/dashboards
+  dashboards:
+    default:
+      app-dashboard:
+        file: dashboards/app-dashboard.json
+
+prometheus:
+  prometheusSpec:
+    serviceMonitorSelectorNilUsesHelm: false
+    serviceMonitorSelector: {}
+    serviceMonitorNamespaceSelector: {}
